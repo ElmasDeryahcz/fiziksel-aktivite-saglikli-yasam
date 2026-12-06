@@ -1,0 +1,15 @@
+body{margin:0}
+h1,h2,h3{font-family:Poppins,sans-serif;line-height:1.2;margin:0}
+p{margin:0}
+
+.act{transition:all .4s}
+.act:hover{transform:translateY(-14px) scale(1.02);box-shadow:0 30px 44px rgba(31,36,48,.28)}
+.act svg{transition:transform .4s}
+.act:hover svg{transform:rotate(-10deg) scale(1.2)}
+
+.go{margin-top:14px;min-height:48px;padding:0 20px;border-radius:999px;border:2px solid #FFFFFF;background:#FFFFFF;color:#1F2430;font:600 15px Inter,sans-serif;cursor:pointer;transition:all .3s}
+.go:hover{background:transparent;color:#FFFFFF}
+.go:focus-visible{outline:4px solid #FFB000;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}
+}
+

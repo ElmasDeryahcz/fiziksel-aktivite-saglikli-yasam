@@ -1,0 +1,6 @@
+/* Kart ızgarası: telefon 1 · tablet 2 · bilgisayar 3 · geniş ekran 4 */
+.cg{display:grid;grid-template-columns:1fr}
+@media (min-width:640px){.cg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1024px){.cg{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:1600px){.cg{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.cg>article>svg:first-child{height:150px}

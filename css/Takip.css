@@ -1,0 +1,16 @@
+body{margin:0}
+.tk button{cursor:pointer;font:600 16px Inter,sans-serif;min-height:48px;transition:transform .25s,box-shadow .25s}
+.tk button:hover{transform:scale(1.06);box-shadow:0 8px 18px rgba(0,0,0,.25)}
+.tk button:focus-visible,.tk input:focus-visible{outline:4px solid #FFB000}
+.tk h2,.tk h3{font-family:Poppins,sans-serif;margin:0}
+.tk p{margin:0}
+.sr{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden}
+.pick{cursor:pointer;display:inline-flex;align-items:center;min-height:48px;padding:0 26px;border-radius:999px;background:#FFFFFF;color:#5A32A3;border:2px dashed #5A32A3;font-weight:600;transition:all .3s}
+.pick:hover{background:#5A32A3;color:#FFFFFF}
+.sr:focus-visible + .pick{outline:4px solid #FFB000;outline-offset:3px}
+.breath{animation:br 8s ease-in-out infinite}
+@keyframes br{50%{transform:scale(1.5)}
+}
+@media (prefers-reduced-motion:reduce){.breath{animation:none}
+}
+

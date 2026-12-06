@@ -1,0 +1,8 @@
+body{margin:0}
+h1,h2{font-family:Poppins,sans-serif;line-height:1.2;margin:0}
+p{margin:0}
+input,textarea,button{transition:box-shadow .2s,transform .2s}
+input:focus,textarea:focus{outline:3px solid #C8102E;box-shadow:0 0 0 6px #FBE9EB}
+button:hover{transform:translateY(-3px);box-shadow:0 12px 24px rgba(200,16,46,.35)}
+button:focus-visible{outline:4px solid #FFB000;outline-offset:3px}
+

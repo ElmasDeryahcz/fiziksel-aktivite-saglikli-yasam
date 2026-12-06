@@ -1,0 +1,10 @@
+body{margin:0}
+h1,h2,h3{font-family:Poppins,sans-serif;line-height:1.2;margin:0}
+p{margin:0}
+.ev{transition:all .3s}
+.ev:hover{transform:translateY(-8px);box-shadow:0 20px 32px rgba(31,36,48,.14)}
+.go{color:#FFFFFF;background:#C8102E;border:2px solid #C8102E;transition:all .3s}
+.go:hover{background:#FFFFFF;color:#C8102E}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;color:#C8102E}
+a:focus-visible,summary:focus-visible{outline:4px solid #FFB000}
+

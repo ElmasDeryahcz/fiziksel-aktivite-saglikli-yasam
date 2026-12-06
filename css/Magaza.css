@@ -1,0 +1,32 @@
+body{margin:0}
+.mg h2,.mg h3{font-family:Poppins,sans-serif;margin:0}
+.mg p{margin:0}
+.mg button{cursor:pointer;min-height:48px;width:100%;border-radius:999px;border:2px solid var(--food,#1E6B45);background:var(--food,#1E6B45);color:#FFFFFF;font:600 15px Inter,sans-serif;transition:all .3s}
+.mg button:hover{background:#FFFFFF;color:var(--food,#1E6B45);transform:scale(1.04)}
+.mg button:focus-visible{outline:4px solid #FFB000}
+.mg .icb{width:56px;height:56px;min-height:56px;padding:0;border:0;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.mg .icb:hover{background:var(--bg);transform:translateY(-6px) rotate(-6deg);box-shadow:0 10px 18px rgba(31,36,48,.25)}
+.plant{flex:0 1 auto;min-width:0;display:flex;align-items:flex-end;margin:0 -4px}
+.plant svg{display:block;height:auto;transform-origin:bottom center;animation:grow .7s cubic-bezier(.2,1.5,.4,1) both;overflow:visible}
+.pl-tree{width:clamp(80px,14vw,150px)}
+.pl-daisy{width:clamp(34px,5.4vw,58px)}
+.pl-tulip{width:clamp(34px,5.6vw,60px)}
+.pl-sprout{width:clamp(28px,4.4vw,46px)}
+@keyframes grow{from{transform:scale(0)}}
+/* rüzgâr: gövde ve çiçekler sallanır */
+.sw{transform-box:fill-box;transform-origin:50% 100%;animation:ruzgar 3.6s ease-in-out infinite}
+.sw.tw{animation-duration:5.5s;animation-name:ruzgarA}
+.plant:nth-child(3n+1) .sw{animation-delay:-1.2s}
+.plant:nth-child(3n+2) .sw{animation-delay:-2.4s}
+@keyframes ruzgar{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(4deg)}}
+@keyframes ruzgarA{0%,100%{transform:rotate(-1deg)}50%{transform:rotate(1.4deg)}}
+.cloud{animation:drift 9s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translateX(50px)}}
+/* yavaş güneş batışı */
+.dusk{position:absolute;inset:0;background:linear-gradient(180deg,#5B4B9C 0%,#E8607A 55%,#FFB36B 100%);opacity:0;animation:dusk 90s ease-in-out infinite alternate;pointer-events:none}
+@keyframes dusk{0%,20%{opacity:0}100%{opacity:.6}}
+.sun{animation:batis 90s ease-in-out infinite alternate}
+@keyframes batis{0%,15%{transform:translate(0,0)}100%{transform:translate(-110px,230px)}}
+.sunc{animation:gunrenk 90s ease-in-out infinite alternate}
+@keyframes gunrenk{0%,30%{fill:#FFCB47;stroke:#FFCB47}100%{fill:#FF7A3D;stroke:#FF7A3D}}
+@media (prefers-reduced-motion:reduce){.plant svg,.cloud,.sw,.dusk,.sun,.sunc{animation:none}}
